@@ -2,7 +2,8 @@
   "name": "One Midnight Islands",
   "dark": true,
   "author": "konan.cloud",
-  "editorScheme": "/themes/onemidnightislands.xml",
+  "parentTheme": "Islands Dark",
+  "editorScheme": "/themes/onemidnight.xml",
   "colors": {
     "accentColor": "#ffffff",
     "bgPrimary": "#0a0a0a",
@@ -15,6 +16,20 @@
       "selectionBackground": "bgSecondary",
       "selectionForeground": "#FFFFFF",
       "borderColor": "bgPrimary"
+    },
+    "Islands": 1,
+    "Island": {
+      "arc": 20,
+      "arc.compact": 16,
+      "borderWidth": 5,
+      "borderWidth.compact": 4,
+      "borderColor": "panelColor",
+      "inactiveAlpha": 0,
+      "inactiveAlphaInStatusBar": {
+        "os.mac": 0.2,
+        "os.windows": 0,
+        "os.linux": 0.15
+      }
     },
     "ToolWindow": {
       "Header": {
@@ -44,6 +59,9 @@
       "background": "bgPrimary"
     },
     "Panel.background": "bgPrimary",
-    "SidePanel.background": "bgPrimary"
+    "SidePanel.background": "bgPrimary",
+    "Notification": {
+      "background": "bgPrimary"
+    }
   }
 }

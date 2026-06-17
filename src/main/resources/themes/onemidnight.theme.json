@@ -9,9 +9,44 @@
     "bgSecondary": "#161718"
   },
   "ui": {
-    "*.background": "#0a0a0a",
-    "*.foreground": "#ABB2BF",
-    "*.selectionBackground": "#161718",
-    "*.selectionForeground": "#FFFFFF"
+    "*": {
+      "background": "bgPrimary",
+      "foreground": "#ABB2BF",
+      "selectionBackground": "bgSecondary",
+      "selectionForeground": "#FFFFFF",
+      "borderColor": "bgPrimary"
+    },
+    "ToolWindow": {
+      "Header": {
+        "background": "bgPrimary",
+        "inactiveBackground": "bgPrimary"
+      },
+      "HeaderTab": {
+        "selectedBackground": "bgPrimary",
+        "selectedInactiveBackground": "bgPrimary",
+        "hoverBackground": "bgPrimary",
+        "hoverInactiveBackground": "bgPrimary"
+      }
+    },
+    "TabbedPane": {
+      "contentAreaColor": "bgPrimary"
+    },
+    "EditorTabs": {
+      "underlinedTabBackground": "bgPrimary"
+    },
+    "DefaultTabs": {
+      "underlineColor": "#568AF2",
+      "inactiveUnderlineColor": "#568AF2",
+      "activeBackground": "bgPrimary",
+      "inactiveBackground": "bgPrimary"
+    },
+    "Editor": {
+      "background": "bgPrimary"
+    },
+    "Panel.background": "bgPrimary",
+    "SidePanel.background": "bgPrimary",
+    "Notification": {
+      "background": "bgPrimary"
+    }
   }
 }
