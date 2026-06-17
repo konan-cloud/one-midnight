@@ -14,5 +14,6 @@
         <themeProvider
             id="com.github.gakido07.onemidnight.theme"
             path="/themes/onemidnight.theme.json"/>
+        <themeProvider id="com.github.gakido07.onemidnightislands.theme" path="/themes/onemidnightislands.theme.json"/>
     </extensions>
 </idea-plugin>

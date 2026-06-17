@@ -1,0 +1,49 @@
+{
+  "name": "One Midnight Islands",
+  "dark": true,
+  "author": "konan.cloud",
+  "editorScheme": "/themes/onemidnightislands.xml",
+  "colors": {
+    "accentColor": "#ffffff",
+    "bgPrimary": "#0a0a0a",
+    "bgSecondary": "#161718"
+  },
+  "ui": {
+    "*": {
+      "background": "bgPrimary",
+      "foreground": "#ABB2BF",
+      "selectionBackground": "bgSecondary",
+      "selectionForeground": "#FFFFFF",
+      "borderColor": "bgSecondary"
+    }
+  },
+  "ToolWindow": {
+    "Header": {
+      "background": "bgPrimary",
+      "inactiveBackground": "bgPrimary"
+    },
+    "HeaderTab": {
+      "selectedBackground": "bgPrimary",
+      "selectedInactiveBackground": "bgPrimary",
+      "hoverBackground": "bgPrimary",
+      "hoverInactiveBackground": "bgPrimary"
+    }
+  },
+  "TabbedPane": {
+    "contentAreaColor": "bgPrimary"
+  },
+  "EditorTabs": {
+    "underlinedTabBackground": "bgPrimary"
+  },
+  "DefaultTabs": {
+    "underlineColor": "#568AF2",
+    "inactiveUnderlineColor": "#568AF2",
+    "hoverBackground": "bgPrimary",
+    "background": "bgPrimary"
+  },
+  "Editor": {
+    "background": "bgPrimary"
+  },
+  "Panel.background": "bgPrimary",
+  "SidePanel.background": "bgPrimary"
+}
