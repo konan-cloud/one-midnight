@@ -1,19 +1,18 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
-    <id>com.github.gakido07.onemidnight</id>
-    <name>one-midnight</name>
+    <id>com.github.konan-cloud.one-midnight</id>
+    <name>One Midnight</name>
     <vendor url="https://github.com/konan-cloud">konan.cloud</vendor>
     <description><![CDATA[
         <p><b>one-midnight</b></p>
-        <p>One Dark with full UI element control</p>
+        <p>A pitch-black VS Code theme based on One Dark Pro with #0a0a0a backgrounds</p>
     ]]></description>
-
+    <idea-version since-build="241"/>
     <depends>com.intellij.modules.platform</depends>
-
     <extensions defaultExtensionNs="com.intellij">
         <themeProvider
-            id="com.github.gakido07.onemidnight.theme"
+            id="com.github.konan-cloud.onemidnight.theme"
             path="/themes/onemidnight.theme.json"/>
-        <themeProvider id="com.github.gakido07.onemidnightislands.theme" path="/themes/onemidnightislands.theme.json"/>
+        <themeProvider id="com.github.konan-cloud.onemidnightislands.theme" path="/themes/onemidnightislands.theme.json"/>
     </extensions>
 </idea-plugin>
